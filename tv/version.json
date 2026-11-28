@@ -1,8 +1,8 @@
 {
- "version": "0.2.63",
+ "version": "0.2.64",
  "css": {
   "path": "app.css",
-  "sha256": "0613a54e9fb181cf995767aef9ad4712c8d7277a80614488c3a4e01ea7155c70"
+  "sha256": "36ebcfe922dc3ac8fe1c3be5cd77849b229e05a314aeee5abe80ddf8fa7eaf35"
  },
  "body": {
   "path": "body.html",
@@ -15,15 +15,15 @@
   },
   {
    "path": "js/util.js",
-   "sha256": "96097e1ebf2c0e3926c330e8b14d68ca45cf7b9d8bf83d9fb23a8641e17335b3"
+   "sha256": "0d64d4c7ff29a9ab03e65c8528407af53f57a7023c84cd4ad0b45cc26cf41deb"
   },
   {
    "path": "js/nav.js",
-   "sha256": "31a53aaf744c7b09b4683715de7e31f3d0215dbb89fbc0694214a15f7e712211"
+   "sha256": "4b3b3dd9e12bdef7aab57a136e7a82cf0f41a387fb88938d83766bd3b190290d"
   },
   {
    "path": "js/store.js",
-   "sha256": "9178c4e27db5a9a057a0ada03d96c06b525e48ac4d5db79c7e47853b0c41acd2"
+   "sha256": "8b19aab135f67809fdd46b6d4faf61ad1d9ab79837329a0368f43215a3cb3d9b"
   },
   {
    "path": "js/api.js",
@@ -31,7 +31,7 @@
   },
   {
    "path": "js/addons.js",
-   "sha256": "35ae0927cb985ab2f036ab44ead47be883667c91021c3353a5fdd548b91022bb"
+   "sha256": "959df593ceb844bc3a8d3276f306b49db16d27a0a1ed21c56da0fbd532b1d572"
   },
   {
    "path": "js/library.js",
@@ -79,7 +79,7 @@
   },
   {
    "path": "js/episodes.js",
-   "sha256": "a21e9972b9847969ae248fc82b11acafb68b76837304f41a5ea4658239689b96"
+   "sha256": "c8dbf681c200b36e48c603465d621ccef872464fdbb0cbe3de95d28b8f19662f"
   },
   {
    "path": "js/replays.js",
@@ -103,7 +103,7 @@
   },
   {
    "path": "js/views.js",
-   "sha256": "2fc484beda1420b1b9ad4b011c5a3f3e3d2b8129df7fd2842518ea4efbefcaf8"
+   "sha256": "3405804c60501b29569dcaf78d434bf9ac491316e7b71a711fd265fe2df72940"
   },
   {
    "path": "js/sportworld.js",
@@ -120,6 +120,10 @@
   {
    "path": "js/sub.js",
    "sha256": "8203d37d74dcd4dc50d07d94c1f1e041aa95627bc98610a8b1adebe5c1b8aa51"
+  },
+  {
+   "path": "js/crash.js",
+   "sha256": "1ebf95ce21ed1382e53aff310ebf6bc7f8374b035a4a7bc7e0f393f38ec5ba77"
   },
   {
    "path": "js/main.js",
