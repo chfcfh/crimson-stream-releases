@@ -1,5 +1,5 @@
 {
- "version": "0.2.65",
+ "version": "0.2.66",
  "css": {
   "path": "app.css",
   "sha256": "d72934142a2db1c24de2c8de5c05fa771daca45ac42430807c7c5033c63e39d3"
@@ -35,7 +35,7 @@
   },
   {
    "path": "js/addons.js",
-   "sha256": "959df593ceb844bc3a8d3276f306b49db16d27a0a1ed21c56da0fbd532b1d572"
+   "sha256": "b69f38378e1146dcd15f1be1c097d716332c27ada9e61ccfee7528a1ab2b918c"
   },
   {
    "path": "js/library.js",
@@ -99,7 +99,7 @@
   },
   {
    "path": "js/findbar.js",
-   "sha256": "bc4795c996aca028c553b1004999550b3d0c5090c237304614ca7b558476e54f"
+   "sha256": "6d9f78227a161037b8703cbf9639228d27bcbbfad14e2934f7c61e8093c99aaa"
   },
   {
    "path": "js/together.js",
