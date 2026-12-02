@@ -1,8 +1,8 @@
 {
- "version": "0.2.68",
+ "version": "0.2.69",
  "css": {
   "path": "app.css",
-  "sha256": "d72934142a2db1c24de2c8de5c05fa771daca45ac42430807c7c5033c63e39d3"
+  "sha256": "b607906319990eb7ac2decb4936f2fa7e12dddf8bb1707c46f015de5d9393d85"
  },
  "body": {
   "path": "body.html",
@@ -19,7 +19,7 @@
   },
   {
    "path": "js/brand.js",
-   "sha256": "8c53659516361c33cc0426bd4e87f45d4a3067f0246d21070e68cb8e36ab0410"
+   "sha256": "24ff9318ef45f690188fdc2953b535313fe9350d6168b05c69a16e913e41c7fb"
   },
   {
    "path": "js/nav.js",
@@ -43,7 +43,7 @@
   },
   {
    "path": "js/streams.js",
-   "sha256": "6a68f15b7376700799f20d815f04e58b2f8f04005203ef747f7785c6923fd1cb"
+   "sha256": "cf792e62f324afaebfde0fd018f776a1f04a8c3e9d565a98826557d11016e998"
   },
   {
    "path": "js/subs.js",
@@ -75,7 +75,7 @@
   },
   {
    "path": "js/player.js",
-   "sha256": "26f10e93fcc1f3652b410b6021e98b9ab0323dedab8dce5fb913cbe2fcb93120"
+   "sha256": "815b18f61aff5c1542da620d17728eb7eb0868c48199261e9c254e33e1067461"
   },
   {
    "path": "js/matchplay.js",
@@ -91,7 +91,7 @@
   },
   {
    "path": "js/desktop.js",
-   "sha256": "f03c8882c4b6bd600746ff7835e8691a708a7876894d41f02bd03e8b03bf21e5"
+   "sha256": "5b825c8c173632f6ad6ad94ce28397b982b75dae7d72c60c93041bcb384d6fac"
   },
   {
    "path": "js/roll.js",
@@ -107,7 +107,7 @@
   },
   {
    "path": "js/views.js",
-   "sha256": "247df6d6324e3b6276296e19a6e1a0d73a1f4b742ec6ec4137b34d64cc0caa82"
+   "sha256": "8bbe269656a50268a8f92d4c54e643312691e6b2c12f5b83772dbd954d90c5be"
   },
   {
    "path": "js/sportworld.js",
