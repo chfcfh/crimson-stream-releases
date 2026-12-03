@@ -1,5 +1,5 @@
 {
- "version": "0.2.69",
+ "version": "0.2.70",
  "css": {
   "path": "app.css",
   "sha256": "b607906319990eb7ac2decb4936f2fa7e12dddf8bb1707c46f015de5d9393d85"
@@ -35,7 +35,7 @@
   },
   {
    "path": "js/addons.js",
-   "sha256": "7c7fde2ff44689da5c6632f67c2bfb1c26df7f2761bf998f76f489580752438a"
+   "sha256": "33cfa8f747bd0c9da57254a8129889748606d6d0313c659ddf5470032a3acbce"
   },
   {
    "path": "js/library.js",
