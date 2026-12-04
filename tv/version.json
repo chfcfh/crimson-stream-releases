@@ -1,8 +1,8 @@
 {
- "version": "0.2.70",
+ "version": "0.2.71",
  "css": {
   "path": "app.css",
-  "sha256": "b607906319990eb7ac2decb4936f2fa7e12dddf8bb1707c46f015de5d9393d85"
+  "sha256": "d3c04943c10b80380878a639fe23367c586db5079790f2d41a8479666550c56e"
  },
  "body": {
   "path": "body.html",
@@ -15,7 +15,7 @@
   },
   {
    "path": "js/util.js",
-   "sha256": "5f137f647735e745e09db30838586ceafdf94a8f29b34a639c8523e8651e8dbc"
+   "sha256": "f30c37dbb3ec2a350888ae9f86930678b506de1e46d539d6df6d8dcc389d2e58"
   },
   {
    "path": "js/brand.js",
@@ -40,6 +40,10 @@
   {
    "path": "js/library.js",
    "sha256": "b9b31e6f91222514bbb7c2373a72a3c336be688986d81deb67d107080ed544c3"
+  },
+  {
+   "path": "js/mine.js",
+   "sha256": "a6af6daea59ff4c2ad8ec4e9fef19a12721abfe59c73d3adb44cbda8286bdbe6"
   },
   {
    "path": "js/streams.js",
@@ -107,7 +111,7 @@
   },
   {
    "path": "js/views.js",
-   "sha256": "8bbe269656a50268a8f92d4c54e643312691e6b2c12f5b83772dbd954d90c5be"
+   "sha256": "57fef40458f1623513a38873c654150dd00bfade4d692e7f145937735017cfa5"
   },
   {
    "path": "js/sportworld.js",
@@ -131,7 +135,7 @@
   },
   {
    "path": "js/main.js",
-   "sha256": "f9bf970db7e0846e94adfa0df1ff0fc877cffc73571af0eca91f981f73e389c7"
+   "sha256": "5431ea0bd51c84d9540357bb637ca47141aea12fe6493c6c37d850e195f7cef4"
   }
  ]
 }
