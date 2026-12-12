@@ -1,8 +1,8 @@
 {
- "version": "0.2.73",
+ "version": "0.2.74",
  "css": {
   "path": "app.css",
-  "sha256": "51aab943c9dca05b012a901811fb92e4b3db66f5e31d7156a9755a67e009ecd3"
+  "sha256": "5e0da7fcf5e8fba254f91a1d5990aa03ba821135ea10c06e8fd8008340726b95"
  },
  "body": {
   "path": "body.html",
@@ -79,7 +79,7 @@
   },
   {
    "path": "js/player.js",
-   "sha256": "b5f9a9128a617d53bd5e6ab9ac5ef491d09c0dbee4f3208ebf7ad46e3a0d0f3b"
+   "sha256": "515e906bed929c8aa1ad85b8b993d4f3537846ebd0b82ba14028c76573a44420"
   },
   {
    "path": "js/matchplay.js",
@@ -87,7 +87,7 @@
   },
   {
    "path": "js/episodes.js",
-   "sha256": "c8dbf681c200b36e48c603465d621ccef872464fdbb0cbe3de95d28b8f19662f"
+   "sha256": "616198a8d0a5714ef44b5e8d4077bd65560337268a214752ef502c0ead7b2890"
   },
   {
    "path": "js/replays.js",
