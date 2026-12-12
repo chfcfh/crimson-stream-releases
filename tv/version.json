@@ -1,5 +1,5 @@
 {
- "version": "0.2.74",
+ "version": "0.2.75",
  "css": {
   "path": "app.css",
   "sha256": "5e0da7fcf5e8fba254f91a1d5990aa03ba821135ea10c06e8fd8008340726b95"
@@ -111,11 +111,11 @@
   },
   {
    "path": "js/together.js",
-   "sha256": "c5cb6e199c54604aef892ab51c0c8717bed74283c505a5409718d644cbec09e0"
+   "sha256": "12cf4d69702cf0393ec31cef44ce25291bf5982170d62cf6e1cef05c6fdff509"
   },
   {
    "path": "js/views.js",
-   "sha256": "28ab1cd5a54415fd726c94ca84b5a796b8f4e7edef27408722a4fd3acb67d2db"
+   "sha256": "784b1302879c18d93f27954fd9a3b3fc5e7d6f46d8bc3a3355354aae29ffe978"
   },
   {
    "path": "js/sportworld.js",
