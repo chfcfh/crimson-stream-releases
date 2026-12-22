@@ -1,12 +1,12 @@
 {
- "version": "0.2.77",
+ "version": "0.2.78",
  "css": {
   "path": "app.css",
-  "sha256": "5e0da7fcf5e8fba254f91a1d5990aa03ba821135ea10c06e8fd8008340726b95"
+  "sha256": "dac407079b6e48e74db46936dd2426bfd1f24cf269355a49f64ad3eae09bf6dc"
  },
  "body": {
   "path": "body.html",
-  "sha256": "a3e096920d826077ed80507b9617d41786d276f1c5331a37a2c2b9bbae1a8ad8"
+  "sha256": "4050d5837407fff5b8a9c25ffeb1b21137ee50a9c53c5ac69a11df93b2a5345a"
  },
  "scripts": [
   {
@@ -15,15 +15,15 @@
   },
   {
    "path": "js/util.js",
-   "sha256": "8614c18ff473e50670e05803a78eda05ad0df11ad0c1e83d8e80af9a7c4ac62e"
+   "sha256": "f62be49d5ca8016916fcfa41ec6ac8fa181ef0bdaa4f89ee6de701d747b66af6"
   },
   {
    "path": "js/brand.js",
-   "sha256": "24ff9318ef45f690188fdc2953b535313fe9350d6168b05c69a16e913e41c7fb"
+   "sha256": "70cca6b7b8e2e677359463a256a9c550383d3028bd4b67a9fcff31a5ffba6d29"
   },
   {
    "path": "js/nav.js",
-   "sha256": "c685d6c3811acfd3f4f8444c241e81408cefe8be1648a5842567315acf3346b3"
+   "sha256": "33827b8f66593c5d63a34efacf433bc0fd00ff04981f67b13d6e9bf95c6d3c8e"
   },
   {
    "path": "js/store.js",
@@ -43,7 +43,7 @@
   },
   {
    "path": "js/mine.js",
-   "sha256": "a6af6daea59ff4c2ad8ec4e9fef19a12721abfe59c73d3adb44cbda8286bdbe6"
+   "sha256": "0578ca2dfe80f842054318c1f1915bef773b7e2860f6ddb5a0ecc3c40190c35e"
   },
   {
    "path": "js/streams.js",
@@ -79,11 +79,11 @@
   },
   {
    "path": "js/player.js",
-   "sha256": "515e906bed929c8aa1ad85b8b993d4f3537846ebd0b82ba14028c76573a44420"
+   "sha256": "a7e2807c7ca89d0bb6613cc6fbe0cffa5760361760bdef63a7a141a3709ca400"
   },
   {
    "path": "js/matchplay.js",
-   "sha256": "c607791942e01ed02b59a04c67caaf6975db59425b0712a4d946d1d290f1a436"
+   "sha256": "3c4298c0719760553213320f3e5ee52f5a9f9959d687b523b66834040e673746"
   },
   {
    "path": "js/episodes.js",
@@ -91,7 +91,7 @@
   },
   {
    "path": "js/replays.js",
-   "sha256": "cc3c2053698bb6c1d863723d1422145598ef87d4e336911ead2cf7f553bff0a2"
+   "sha256": "c33138ccbaddc45eaf53b7325beb208b610ca9f10044d346f5e46360aad51469"
   },
   {
    "path": "js/desktop.js",
@@ -103,11 +103,11 @@
   },
   {
    "path": "js/findbar.js",
-   "sha256": "10c5c209f3b59e09a6e358c78e6664b93cbf10d94a05a298b8671046600541e2"
+   "sha256": "b5fe9a1df9cf9b4885335b5f7e851fba62c5f606d6de17414150ea0fb5f9ba59"
   },
   {
    "path": "js/guard.js",
-   "sha256": "88d208eeffbdecad6b8bc5bdf147258b4edfb92c7c878f90a3a2e1285a15bdb7"
+   "sha256": "63eeede3671a99986317faffdd52a338f127bb30034a9827e30a397c9ac11414"
   },
   {
    "path": "js/together.js",
@@ -115,15 +115,15 @@
   },
   {
    "path": "js/views.js",
-   "sha256": "784b1302879c18d93f27954fd9a3b3fc5e7d6f46d8bc3a3355354aae29ffe978"
+   "sha256": "90b516aff6ac9a4a33b53f596aa1b1e28e9caac463ccb467284e2994ae0ebe4b"
   },
   {
    "path": "js/sportworld.js",
-   "sha256": "0ec37fd93a63d7f40fc4402c805689d6751fd552ce4d310407952d5d32f1a830"
+   "sha256": "6bf208b035781f815f4b9ebce8790ac61d838324c2df2e96d58cac791dcd0336"
   },
   {
    "path": "js/ufcworld.js",
-   "sha256": "d7f712e44d2882c34962b6311ccabe40acdebdb6fd34623e17dd6320bd06ce17"
+   "sha256": "6095747f7f7eaa814adb94fe444bfa9b230e4ac056b01686d6b9c53074e2acb1"
   },
   {
    "path": "js/update.js",
@@ -131,7 +131,7 @@
   },
   {
    "path": "js/sub.js",
-   "sha256": "533aed0c07f010a32e6f06e3b6d6637bcc409ccc7a6f4dc85223bdead266e0d8"
+   "sha256": "9e7403eb6cc1f9acda4452e958883638caae18546b8376f8681d64078bb7aaf9"
   },
   {
    "path": "js/crash.js",
@@ -139,7 +139,7 @@
   },
   {
    "path": "js/main.js",
-   "sha256": "5431ea0bd51c84d9540357bb637ca47141aea12fe6493c6c37d850e195f7cef4"
+   "sha256": "1e44d337854ca1043d04c835a3f19d42d0aa8f51bd5a65be998ea81abfd5fd56"
   }
  ]
 }
