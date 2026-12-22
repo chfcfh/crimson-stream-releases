@@ -1,5 +1,5 @@
 {
- "version": "0.2.76",
+ "version": "0.2.77",
  "css": {
   "path": "app.css",
   "sha256": "5e0da7fcf5e8fba254f91a1d5990aa03ba821135ea10c06e8fd8008340726b95"
@@ -111,7 +111,7 @@
   },
   {
    "path": "js/together.js",
-   "sha256": "12cf4d69702cf0393ec31cef44ce25291bf5982170d62cf6e1cef05c6fdff509"
+   "sha256": "84b95a3626240c584f85425c3f4bbeba1ec0d2043e7f72c82882c165a92ed523"
   },
   {
    "path": "js/views.js",
