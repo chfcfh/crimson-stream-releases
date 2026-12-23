@@ -1,8 +1,8 @@
 {
- "version": "0.2.79",
+ "version": "0.2.80",
  "css": {
   "path": "app.css",
-  "sha256": "3d439f6d1a87b5f9b8ec5acbde6656ae83968a14d5ec32322020cd430717895f"
+  "sha256": "725feee12b7ce14b7402f208ca3b33d542350f4e22a28af4980cde8a91ac7a53"
  },
  "body": {
   "path": "body.html",
@@ -19,7 +19,7 @@
   },
   {
    "path": "js/brand.js",
-   "sha256": "74dc9ccdf264bb0ef023865214ba5d7d0ef7f2c1683b522d59fad9d08099635a"
+   "sha256": "71b77663b8aacb95eaa60df3528757699fe8c932035e2a8533bbb9938713a46a"
   },
   {
    "path": "js/liveicons.js",
