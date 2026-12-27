@@ -1,5 +1,5 @@
 {
- "version": "0.2.81",
+ "version": "0.2.82",
  "css": {
   "path": "app.css",
   "sha256": "0f5c44afb64cba4ed031da3036bea6e231cba6ca61f14f7fae16ecf3eb749914"
@@ -39,7 +39,7 @@
   },
   {
    "path": "js/addons.js",
-   "sha256": "1243b98f8e93faaef52e260de214a84af183fc45a95894b2c60d8d1aa1569d20"
+   "sha256": "a6bf066a234fb86f1eed6014697ea0c7c5c831f4ac280ef094eff5b3a38bb3ec"
   },
   {
    "path": "js/library.js",
