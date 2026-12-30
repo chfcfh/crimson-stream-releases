@@ -1,8 +1,8 @@
 {
- "version": "0.2.83",
+ "version": "0.2.84",
  "css": {
   "path": "app.css",
-  "sha256": "0f5c44afb64cba4ed031da3036bea6e231cba6ca61f14f7fae16ecf3eb749914"
+  "sha256": "697daab0f6265ea90f4fce5183f7d3e3f11593bd8063b9222b71d724cd43980d"
  },
  "body": {
   "path": "body.html",
@@ -31,7 +31,7 @@
   },
   {
    "path": "js/store.js",
-   "sha256": "5da71edf31b73e65645d9ebe35a3e8002ff4846b59bb938ccf69842ad59f52a1"
+   "sha256": "53046f305bf9730696bf981131ade07fabddf113a0dee0c0950f018b5d84e1bf"
   },
   {
    "path": "js/api.js",
@@ -119,7 +119,7 @@
   },
   {
    "path": "js/views.js",
-   "sha256": "bb7d168d5e0f3d898e92c2c175f24a9b05de62dc8d13752aece364f85663e47c"
+   "sha256": "bbd56d511ac787a99135727946f47a18cf588a351cfe45758c92b2feca006ddf"
   },
   {
    "path": "js/sportworld.js",
