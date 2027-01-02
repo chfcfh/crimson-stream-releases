@@ -1,5 +1,5 @@
 {
- "version": "0.2.84",
+ "version": "0.2.85",
  "css": {
   "path": "app.css",
   "sha256": "697daab0f6265ea90f4fce5183f7d3e3f11593bd8063b9222b71d724cd43980d"
@@ -50,12 +50,16 @@
    "sha256": "0578ca2dfe80f842054318c1f1915bef773b7e2860f6ddb5a0ecc3c40190c35e"
   },
   {
+   "path": "js/makers.js",
+   "sha256": "3329de9cb4aecfcb1d0588bb66a4e2ddb406ef652722be93525f2cdf4b40068d"
+  },
+  {
    "path": "js/streams.js",
    "sha256": "08c7c6439f24d51f6b98325433cb2e5052737fb1bc9298ace294e292d026c840"
   },
   {
    "path": "js/subs.js",
-   "sha256": "c98456bce00060d877695e4682661aa7a366a8cb6fdc6c2e1d7205cf119ac08a"
+   "sha256": "00edb105483ed201a8af2a24c8d4992c7ef3eb967a17f85d9119080ecc536e8b"
   },
   {
    "path": "js/linefit.js",
@@ -71,7 +75,7 @@
   },
   {
    "path": "js/session.js",
-   "sha256": "9ddbd951a1b4b1ed081a3044578632a1cde719fa6e8a9895ccab27a1a21044ef"
+   "sha256": "69d5343078b49403f7a705f5fef529fd0939728873d87009fe664a9cf342bc2d"
   },
   {
    "path": "js/skips.js",
@@ -83,7 +87,7 @@
   },
   {
    "path": "js/player.js",
-   "sha256": "021a375d6a74abce2cbac542b5afce566ca6854a2db9317a323fc8f545157548"
+   "sha256": "81da0c801d5e531e0f88e14aba2d5ad477f7ff9951d9cc415b68ac868e88ffbe"
   },
   {
    "path": "js/matchplay.js",
@@ -99,7 +103,7 @@
   },
   {
    "path": "js/desktop.js",
-   "sha256": "c2ef79b5e2b39fa393d75b5d9b9c800a4b27b29f17726e06405853f40d7fb78a"
+   "sha256": "a2769073a6cf1098212265a34b8cea5f4a4873e1896cad862850215888628aa1"
   },
   {
    "path": "js/roll.js",
